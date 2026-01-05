@@ -1,0 +1,19 @@
+You start by writing unit test cases that fails.
+TDD (Test-Driven Development) is a software development practice where you write tests before writing the actual implementation code.
+It follows a short, iterative cycle often. called Red-Green-Refactor:
+
+TDD Cycle
+========
+Red Write a failing test for a new feature or functionality.
+Green Write the minimum code necessary to make the test pass.
+Refactor Improve the code while keeping all tests green.
+
+
+
+
+
+
+
+
+
+

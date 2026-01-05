@@ -1,0 +1,164 @@
+//Press Ctrl+Shift+T
+In Intellij for creating Test Cases
+
+// Press Alt+Enter in intellij for Resolving dependencies
+
+In JUnit 5, assertAll is used to group multiple assertions together so that all of them are executed,
+and you get a report of all failures instead of stopping at the first one.
+This is especially useful for validating multiple properties of an object in a single test.
+
+
+Key Points:
+============
+assertAll takes a heading (optional) and a varargs of Executable lambdas.
+All assertions inside assertAll run even if some fail.
+The test fails only after all assertions are evaluated, and it reports all failures together.
+
+Key Points:
+============
+assertFalse (condition) checks that the condition evaluates to false.
+You can add an optional failure message as the second argument. If the condition is true, the test fails.
+
+Key Points:
+============
+assertNull(object) checks that the object reference is null. You can provide an optional failure message as the second argument. If the object is not null, the test fails.
+
+
+assertArrayEquals
+============
+In JUnit 5, the method to compare arrays is assertArrayEquals. It checks whether two arrays are equal in terms of length and element values.
+
+Key Points:
+============
+Works for primitive arrays and object arrays.
+Compares arrays element by element.
+Optional failure message can be added as the third argument.
+
+
+@BeforeEach
+=============
+In JUnit 5, @BeforeEach is an
+annotation used to mark a method that should run before each test method in the class. It's commonly used for setting up test data or initializing resources.
+
+Key Points:
+============
+@BeforeEach ensures fresh setup for every test, avoiding shared state issues. Runs before each test method,
+not once for the whole class (that's @BeforeAll). Perfect for initializing objects, opening connections, or resetting data.
+
+
+@AfterEach
+==========
+In JUnit 5, @AfterEach is used to mark a method that should run after each test method in the class.
+It's typically used for cleanup tasks like closing resources, resetting states, or logging.
+
+
+Key Points:
+===========
+@AfterEach runs after every test method, ensuring proper cleanup.
+Useful for releasing resources like database connections, files, or resetting shared variables.
+Complements @BeforeEach for setup/teardown logic.
+
+
+@BeforeAll
+==========
+In JUnit 5, @BeforeAll is used to mark a method that runs once before all test methods in the class.
+It's typically used for global setup, like initializing shared resources (database connections, configuration, etc.).
+
+Key Points:
+===========
+The method must be static (or in a @TestInstance (Lifecycle.PER CLASS) class).
+Runs only once before any test in the class.
+Ideal for expensive setup tasks (e.g., starting a server, loading configs).
+
+
+
+@AfterAll
+==========
+In JUnit 5, @AfterAll is used to mark a method that runs once after all test methods in the class.
+It's typically used for global cleanup, like closing database connections, shutting down servers, or releasing shared resources.
+method *must be static** (or use @TestInstance (Lifecycle.PER_CLASS) to allow non-static).
+
+Runs *only once* after all tests in the class.
+Ideal for expensive cleanup tasks (closing DB, stopping servers, etc.).
+
+
+Junit 4
+---------
+@Before
+@After
+@BeforeClass
+@AfterClass
+@Ignore
+
+Junit 5
+--------
+@BeforeEach
+@AfterEach
+@BeforeAll
+@AfterAll
+@Disabled
+
+In Junit4 we need to write public before each method name.
+In Junit5 we don't need to write public before each method name.
+
+
+@ParameterizedTest
+
+@ValueSource
+
+
+@CsvSource
+
+
+@MethodSource - For complex or dynamic data
+
+
+@RepeatedTest - To run same test multiple times.
+
+
+@DisplayName => In Junit5 @DisplayName is used to give a custom, human-readable name to test class or test method.
+
+
+@Disabled annotation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
